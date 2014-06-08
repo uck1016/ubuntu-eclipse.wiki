@@ -14,3 +14,17 @@ $("#banner").hide() - hides the element with id="banner".
 And to prevent any jQuery code from running before the document loads, it is considered as a good practice to include all the jQuery funtions inside the method: 
 $(document).ready(function(){...//all Jquery methods//...});
 ***
+Most DOM events have an equivalent jQuery method such as click(), dblclick(), mouseenter(), mouseleave(),hover() ..etc
+hover() method takes two parameters, mouseenter and mouseleave. so it has two functions inside the method, the first would run on mouse enter and the second on mouseleave.
+Useful jQuery effect methods:
+show()/hide()/fadeIn(speed,callback)/fadeOut(speed,callback)
+slideDown()
+slideUp()
+slideToggle()
+jQuery effect methods are often used with callback function in order to avoid the execution of next line of code before the effect is finished.
+Three simple and usefull jQuery methods to retrieve the HTML content:
+text()
+html()
+attr()--used to get attributes.
+**Important jQuery traversing**
+
