@@ -1,0 +1,5 @@
+* OpenMRS is installed widely throughout the developing world, and is backed by powerhouses like Paul Farmer’s PIH and the Gates Foundation. This software seems to be tailored for collecting very structured data on a limited set of patient encounters. On the plus side, this means that large-scale analysis of the data is possible, but at the cost of inflexibility and high cost of implementation if there are many types of interactions that need to be tracked.
+* OpenEMR, on the other hand, is a comprehensive software package aimed at general practice medical facilities. It has all kinds of features that are missing in OpenMRS like billing and appointment scheduling. On the other hand, I worry that the custom forms that I can design with it won’t be suited to the reporting and analysis that we need and that OpenMRS makes easy.
+
+versatile system and can be configured to fit any type of healthcare organization, from
+clinics and medical practices to nursing homes and large hospitals
