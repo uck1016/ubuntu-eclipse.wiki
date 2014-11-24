@@ -11,3 +11,5 @@ Challenging Questions:
 2)
 3)
  
+Ref:
+https://blogs.oracle.com/MySQL/entry/nosql_memcached_api_for_mysql
