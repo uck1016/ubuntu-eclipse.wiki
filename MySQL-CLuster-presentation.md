@@ -13,3 +13,7 @@ Challenging Questions:
  
 Ref:
 https://blogs.oracle.com/MySQL/entry/nosql_memcached_api_for_mysql
+http://scriptingmysql.wordpress.com/2014/05/01/use-mysql-to-store-nosql-and-sql-data-in-the-same-database-using-memcached-and-innodb/
+
+http://www.slideshare.net/jdduncan/my-sql-tutorialoscon2012
+
