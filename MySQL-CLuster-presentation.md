@@ -1,7 +1,7 @@
 Easy questions:
 1) 
 2) Name the three different types of nodes implemented in My SQL cluster.
-3) What do we mean by a in memory storage engine ? 
+3) What do we mean by a in memory database system ? 
 Ref:
 http://en.wikipedia.org/wiki/MySQL_Cluster (e2)
 http://dev.mysql.com/doc/refman/5.6/en/mysql-cluster-overview.html (c1)
