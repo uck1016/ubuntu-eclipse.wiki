@@ -10,7 +10,7 @@ http://www.mysql.com/why-mysql/white-papers/guide-to-scaling-web-databases-with-
 http://messagepassing.blogspot.co.uk/2012/03/cap-theorem-and-mysql-cluster.html (c2)
 
 Challenging Questions:
-1) List down all the components of a mysql cluster and briefly explain the relationship between them.
+1) Give a pictorial representation of all the components in MySQL cluster showing the relationship between them.
 2) With respect to CAP's theorem, which type of a system is MySQL cluster and explain why ?
 3) Describe the self-healing recovery mechanism in MySQL cluster.
  
